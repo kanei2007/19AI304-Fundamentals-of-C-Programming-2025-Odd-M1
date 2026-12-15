@@ -25,8 +25,26 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main()
+{
+    int a = 100;          
+    float b = 25.5;       
+    char c = 'A';         
+    char str[] = "Hello"; 
+
+    printf("Integer literal: %d\n", a);
+    printf("Float literal: %.1f\n", b);
+    printf("Character literal: %c\n", c);
+    printf("String literal: %s\n", str);
+
+    return 0;
+}
+# Output:Integer literal: 100
+Float literal: 25.5
+Character literal: A
+String literal: Hello
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -56,8 +74,21 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+#define PI 3.14
+
+int main()
+{
+    const int num = 100;
+
+    printf("Macro constant: %.2f\n", PI);
+    printf("Constant variable: %d\n", num);
+
+    return 0;
+}
+# Output:Macro constant: 3.14
+Constant variable: 100
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -80,8 +111,26 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 12.5;
+    double c = 123.456789;
+    char d = 'A';
+
+    printf("Integer value: %d\n", a);
+    printf("Float value: %.2f\n", b);
+    printf("Double value: %lf\n", c);
+    printf("Character value: %c\n", d);
+
+    return 0;
+}
+# Output:Integer value: 10
+Float value: 12.50
+Double value: 123.456789
+Character value: A
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -119,8 +168,60 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and Remainder not possible\n");
+    }
+
+  
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
+# Output:Enter two integers: 10 5
+
+Arithmetic Operations:
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Remainder = 0
+
+Bitwise Operations:
+AND = 0
+OR = 15
+XOR = 15
+Left Shift = 20
+Right Shift = 5
+NOT of a = -11
+NOT of b = -6
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -164,8 +265,33 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch == 'a' || ch == 'e' || ch == 'i' ||
+     ch == 'o' || ch == 'u' || ch == 'A' ||
+     ch == 'E' || ch == 'I' || ch == 'O' ||
+     ch == 'U') ?
+        printf("Vowel") :
+    ((ch >= 'a' && ch <= 'z') ||
+     (ch >= 'A' && ch <= 'Z')) ?
+        printf("Consonant") :
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+        printf("Special Symbol");
+
+    return 0;
+}
+# Output:Enter a character: A
+Vowel
+Enter a character: b
+Consonant
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
